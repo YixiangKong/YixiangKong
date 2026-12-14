@@ -3,7 +3,7 @@
   <img src="./assets/cover.png" width="100%" alt="Yixiang Kong · Combinatorics and formal verification. The 111 points show a queen placement on a 221 × 221 board.">
 </picture>
 
-I study **graph domination** and **combinatorial games**. I use Python to find constructions and counterexamples, and Lean 4 to check proofs. &nbsp; [中文](https://github.com/YixiangKong/YixiangKong/blob/main/README.zh-CN.md)
+I study **graph domination** and **combinatorial games** through exact search in Python and formal proofs in Lean 4. &nbsp; [中文](https://github.com/YixiangKong/YixiangKong/tree/main/zh)
 
 <img align="right" width="14%" src="./assets/queens.png" alt="The Q221 placement seen from above. Gold lines mark the four directions through one queen.">
 
@@ -14,9 +14,9 @@ The **111 queens** in the banner cover all **48,841 squares** of a 221 × 221 bo
 [Paper](https://github.com/YixiangKong/q221-queen-domination/blob/main/paper/main.pdf) &nbsp;·&nbsp; [arXiv](https://arxiv.org/abs/2609.01513) &nbsp;·&nbsp; [Coordinates](https://github.com/YixiangKong/q221-queen-domination/blob/main/data/q221_111_queens.json) &nbsp;·&nbsp; [Density theorem in Lean](https://github.com/YixiangKong/q221-queen-domination/tree/main/lean)
 
 <details>
-<summary>Check the entire board in Python</summary>
+<summary>Check all 48,841 squares in Python</summary>
 
-Run this from the root of [q221-queen-domination](https://github.com/YixiangKong/q221-queen-domination). Each queen needs a distinct row, column and pair of diagonals. Every square must lie on at least one of those lines.
+Run this from the root of [q221-queen-domination](https://github.com/YixiangKong/q221-queen-domination). No two queens can share a row, column or diagonal. Every square must lie on at least one of those lines.
 
 ```python
 import json
@@ -44,7 +44,7 @@ assert all(x in rows or y in cols or x + y in sums or x - y in diffs
 
 ### [Prisoners and Guards](https://github.com/YixiangKong/prisoners-and-guards)
 
-Can the first player avoid losing on a 4 × 4 board? **The second player wins 5–3** under optimal play, whatever the opening. On a 5 × 5 board, the winning margin drops to one.
+Can the first player avoid losing on a 4 × 4 board? **The second player wins 5–3** after any opening under optimal play. On a 5 × 5 board, the winning margin drops to one.
 
 [Paper](https://github.com/YixiangKong/prisoners-and-guards/blob/main/paper/main.pdf) &nbsp;·&nbsp; [中文论文](https://github.com/YixiangKong/prisoners-and-guards/blob/main/paper/chinese.pdf) &nbsp;·&nbsp; [4 × 4 proof in Lean](https://github.com/YixiangKong/prisoners-and-guards/blob/main/lean/Prisoners.lean) &nbsp;·&nbsp; [Exact solvers](https://github.com/YixiangKong/prisoners-and-guards/tree/main/compute)
 

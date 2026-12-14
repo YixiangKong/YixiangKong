@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 560px)" srcset="https://raw.githubusercontent.com/YixiangKong/YixiangKong/main/assets/compact.png">
-  <img src="./assets/cover.png" width="100%" alt="Yixiang Kong · 组合数学与形式化证明。图中 111 个点对应 221 × 221 棋盘上的皇后。">
+  <img src="../assets/cover.png" width="100%" alt="Yixiang Kong · 组合数学与形式化证明。图中 111 个点对应 221 × 221 棋盘上的皇后。">
 </picture>
 
-我研究**图的支配问题**与**组合博弈**，用 Python 搜索构造和反例，用 Lean 4 检验证明。 &nbsp; [English](https://github.com/YixiangKong)
+我研究**图的支配问题**与**组合博弈**，用 Python 搜索构造和反例，用 Lean 4 检验证明。 &nbsp; [English](https://github.com/YixiangKong/YixiangKong#readme)
 
-<img align="right" width="14%" src="./assets/queens.png" alt="俯视图。金线标出一枚皇后所在的行、列和两条对角线。">
+<img align="right" width="14%" src="../assets/queens.png" alt="俯视图。金线标出一枚皇后所在的行、列和两条对角线。">
 
 ### [皇后支配问题](https://github.com/YixiangKong/q221-queen-domination)
 
@@ -40,7 +40,7 @@ assert all(x in rows or y in cols or x + y in sums or x - y in diffs
 
 ---
 
-<img align="right" width="14%" src="./assets/endgame.png" alt="四阶终局，五枚蓝子和三枚红子。">
+<img align="right" width="14%" src="../assets/endgame.png" alt="四阶终局，五枚蓝子和三枚红子。">
 
 ### [囚犯与守卫](https://github.com/YixiangKong/prisoners-and-guards)
 
@@ -53,7 +53,7 @@ assert all(x in rows or y in cols or x + y in sums or x - y in diffs
 
 红方先行，方块表示红子，圆点表示蓝子。每回合可以放入一枚己方棋子，或撤走任意一枚棋子，在另外两个空格各放一枚己方棋子。每步结束时，每枚棋子周围的空格数都要至少等于有棋子的格数，斜向也算相邻。
 
-<img src="./assets/play.png" width="100%" alt="按从左到右、从上到下的顺序读图。蓝方每步都吃掉一枚红子，最终红方三子，蓝方五子。">
+<img src="../assets/play.png" width="100%" alt="按从左到右、从上到下的顺序读图。蓝方每步都吃掉一枚红子，最终红方三子，蓝方五子。">
 
 第八步后，两种走法都无法继续。[蓝方策略的形式化证明](https://github.com/YixiangKong/prisoners-and-guards/blob/main/lean/Prisoners/Blue.lean)覆盖了红方的全部合法应手。
 
